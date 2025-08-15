@@ -1,0 +1,219 @@
+*{
+    margin: 0;
+    padding:0;
+}
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #081b29;
+    color:#fff;
+    scroll-behavior: smooth;
+}
+nav{
+    background-color: #262526;
+    color:#fff;
+    padding:20px;
+}
+nav h1{
+    color:#0ef;
+}
+li,h1,ul{
+    display:inline;
+}
+ul{
+    margin-left: 50%;
+}
+li{
+    padding: 20px;
+    color:gray;
+    cursor:pointer;
+}
+nav li:hover{
+    color:#fff;
+
+}
+.home{
+    height: 100vh;
+    padding:10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 40px;
+    margin-right: 50%;
+}
+.home span{
+    color:#0ef;
+}
+.design .circle{
+    aspect-ratio: 1;
+    position:absolute;
+    border-radius:50%;
+    top:70%;
+    left:80%;
+    transform:translate(-50%,-50%)
+}
+.circle:nth-child(1){
+    background:linear-gradient(90deg,#262525 40%,#262525 30%);
+    width:18rem;
+}
+.circle:nth-child(2){
+    width:25rem;
+    background-image:url("img/pic.jpg");
+    background-size:100%;
+    background-repeat: no-repeat;
+    border: 0.3rem solid yellowgreen;
+    box-shadow: 0 0 4rem #0ef,inset 0 0 1rem #fff,
+    0 0 3rem blue,
+    inset 0 0 2rem cyan,
+    0 0 4rem red,
+    inset 0 0 2rem white;
+}
+.info{
+    padding: 10px;
+    text-align: center;
+}
+.info h2{
+    color:#0ef;
+    padding:10px;
+    font-size: 40px;
+    cursor: pointer;
+}
+.info h2:hover{
+    color:red;
+    display: inline;
+}
+.info p{
+    font-size: 20px;
+}
+.info p span{
+    color:#0ef
+}
+.skill{
+    padding: 10px;
+    text-align: center;
+}
+.skill h2{
+    color:#0ef;
+    cursor: pointer;
+    font-size: 40px;
+    padding:20px;
+}
+.skill h2:hover{
+    color:red;
+    display:inline;
+}
+.skill p{
+    padding:20px;
+    font-size: 20px;
+    width:10px;
+    margin-left: 20%;
+}
+.skill .dis{
+    border-color: #0ef;
+    width:50%;
+    height:10px;
+    border:5px solid;
+    display:inline-block;
+    background-color:linen;
+    border-image: linear-gradient(to right, red, blue) 1
+}
+.p{
+    color:aquamarine;
+}
+.h{
+    color:orange;
+}
+.c{
+    color:blueviolet;
+}
+.j{
+    color:yellow;
+}
+.r{
+    color:#0ef;
+}
+.project h2{
+    padding:20px;
+    font-size: 40px;
+    text-align: center;
+    color:#0ef;
+    cursor: pointer;
+}
+.project h2:hover{
+    color:red;
+}
+.projects-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+.project-card {
+    background: #1e1e1e;
+    padding: 20px;
+    width: 300px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+.project-card:hover {
+    transform: translateY(-5px);
+    background: #272727;
+}
+.contact{
+    background: #262525;
+    padding:20px;
+    text-align: center;
+    margin-top: 20px;
+}
+.contact h2{
+    color:#0ef;
+    padding:10px;
+}
+.contact p{
+    display:inline;
+    margin:20px;
+}
+.contact p span{
+    font-size: 20px;
+    color:red;
+}
+
+.contact a{
+    color:#0ef;
+
+}
+.head a{
+    color:white;
+}
+.head a:hover{
+    color:blueviolet;
+}
+.last a{
+    color:white;
+    padding: 20px;
+    margin-top: 20px;
+    margin-left: 40%;
+    font-size: 30px;
+    display: inline-block;
+    background-color:#262525;
+}
+.last a:hover{
+    color:blueviolet;
+
+}
+.download-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #0ef;
+    color: #000;
+    font-weight: bold;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background 0.3s ease;
+    margin:40px;
+    margin-left: 40%;
+}
+
+.download-btn:hover {
+    background-color: #00c2c2;
+}
